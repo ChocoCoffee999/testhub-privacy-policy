@@ -6,6 +6,6 @@ This document outlines the Privacy Policy for the Test Hub extension. Please sel
 
 ---
 
-## 🇰🇷 [한국어 (Korean)](./kr/README.md)
+## 🇰🇷 [한국어 (Korean)](./kr)
 
-## 🇺🇸 [영어 (English)](./en/README.md)
+## 🇺🇸 [영어 (English)](./en)
